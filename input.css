@@ -1,0 +1,11 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+    html {scroll-behavior: smooth;}
+  .btn-main {
+    @apply p-5 bg-[#0f766e] text-white font-semibold rounded-lg hover:bg-blue-700 transition mt-[-10px]
+  }
+}
