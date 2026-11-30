@@ -579,10 +579,55 @@ html {
   background-color: rgb(29 78 216 / var(--tw-bg-opacity, 1));
 }
 
-.w-\[100\%\] {
+header {
+  position: sticky;
+  top: 0px;
+  display: flex;
   width: 100%;
+  justify-content: space-between;
+  border-bottom-width: 2px;
+  --tw-bg-opacity: 1;
+  background-color: rgb(226 232 240 / var(--tw-bg-opacity, 1));
+  padding: 1.5rem;
+  font-weight: 100;
+}
+
+.mainNav {
+  display: flex;
+  gap: 2.5rem;
+  font-size: 1.25rem;
+  line-height: 1.75rem;
+}
+
+.mainNav a:hover, dialog a:hover {
+  --tw-text-opacity: 1;
+  color: rgb(15 118 110 / var(--tw-text-opacity, 1));
+}
+
+.selectedNav {
+  font-weight: 700;
+  text-decoration-line: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 4px;
+}
+
+.logo {
+  display: flex;
+  gap: 0.25rem;
+}
+
+.logo p {
+  padding: 0.5rem;
+  font-size: 2.25rem;
+  line-height: 2.5rem;
+  font-weight: 100;
 }
 
 .w-full {
   width: 100%;
+}
+
+.text-\[\#0f766e\] {
+  --tw-text-opacity: 1;
+  color: rgb(15 118 110 / var(--tw-text-opacity, 1));
 }
