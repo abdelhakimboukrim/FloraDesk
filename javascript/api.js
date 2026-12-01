@@ -10,16 +10,22 @@ export  function products_fetcher(){
                 throw new Error(`HTTP ${response.status}`);
                 
             }
+            console.log(response)
+            
+            //  console.log(response.json())
             return response.json()
         })
             .then((data) => {
                 console.log(data.plants)
+                //just a boonuuuus both return and store   
+                localStorage.setItem('plants', JSON.stringify(data.plants))
               return data.plants
-            // localStorage.setItem('plants', JSON.stringify(data))
+           
         })
-        .catch(error=>{
-            throw new Error(`Failed to load demo data: ${error.message}`)}
+        .catch((error)=>{
+            throw new Error(`Failed to load plants data: ${error.message}`)}
         )
+    
         
 
 
