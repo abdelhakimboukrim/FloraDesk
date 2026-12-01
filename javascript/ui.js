@@ -1,3 +1,4 @@
-products_render(){
+products_render(array){
+    
     
 }

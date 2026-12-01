@@ -31,3 +31,9 @@ export  function products_fetcher(){
 
 
 }
+
+
+export async function weatther_getter(city){
+const res = await fetch(`https://wttr.in/${encodeURIComponent(city)}?format=j1`);
+
+}
