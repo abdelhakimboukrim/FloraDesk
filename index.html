@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="./output.css">
@@ -7,6 +8,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
 </head>
+
 <body class="w-full">
     <header>
         <a href="index.html">
@@ -16,12 +18,39 @@
             </div>
         </a>
         <nav class="mainNav">
-            <a class="selectedNav" href="index.html" >Dashboard</a>
+            <a class="selectedNav" href="index.html">Dashboard</a>
             <a href="products.html"></a>
             <button class='btn-main' type="button" id="settingsBTN">
             </button>
         </nav>
     </header>
-    
+    <main>
+        <h1>Gestion horticole quotidienne</h1>
+        <section id="hero">
+            <h2>tittle<h2>
+            <P>Suivez vos espèces en stock, repérez les lots sous le seuil <br> critique et ajustez l'arrosage selon les
+                conditions locales.</P>
+        </section>
+        <section id="dashboard">
+            <article class="stat_card" id="category_count"></article>
+            <article class="stat_card" id ="total_count"></article>
+            <article class="stat_card" id="total_value "></article>
+            <article class="stat_card" id=""></article>
+        </section>
+        <section id="weather">
+            <article class="weather_input">
+         <h2>Météo agricole de la ferme</h2>
+         <p>Choisissez une ville ou saisissez votre localité pour <br>obtenir les recommandations d'arrosage.</p>
+         <input type="text" id="city_input">
+         </article>
+         <article class="weather_output">
+          <h2 id ="city"></h2>
+          
+         </article>
+        </section>
+          
+    </main>
+
 </body>
+
 </html>
