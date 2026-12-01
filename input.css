@@ -1,16 +1,16 @@
 
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import "tailwindcss";
+@source "./*.html";
+@source "./javascript/**/*.js";
 
 @layer components {
-    html {scroll-behavior: smooth;}
+    html {scroll-behavior: smooth; height: 10000px;}
   .btn-main {
-    @apply p-5 bg-[#0f766e] text-white font-semibold rounded-lg hover:bg-blue-700 transition mt-[-10px]
+    @apply p-5 bg-[#0f766e] text-white font-semibold rounded-lg hover:bg-blue-700 transition -mt-[10px]
   }
 
   header {
-    @apply border-b-2 flex justify-between font-thin p-6 w-[100%] sticky top-0 bg-slate-200
+    @apply border-b-0 flex justify-between font-thin p-6 w-full sticky top-0 bg-slate-200
   }
 
   .mainNav {
@@ -40,9 +40,7 @@ h2{
   
 }
 
-body {
 
-}
 
 
 .stat_card{
