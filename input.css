@@ -32,4 +32,20 @@
   .logo p {
     @apply text-4xl font-thin p-2
   }
+
+
+/* index page  */
+h2{
+  @apply text-4xl font-semibold p-2 
+  
+}
+
+body {
+
+}
+
+
+.stat_card{
+ @apply  border border-gray-400 border-solid  rounded-md shadow-sm p-4 font-thin text-2xl h-[100px]
+  }
 }
