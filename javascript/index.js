@@ -1,5 +1,5 @@
 console.log('indeeeeex working')
-import {products_fetcher , weatther_getter}from "./api.js"
+import {products_fetcher , weatther_getter , weatther_getter_2}from "./api.js"
 import { products_render } from "./ui.js"
 
 //doom slectionss
@@ -14,4 +14,5 @@ products_fetcher()
 
 
 products_render(data,productsBox)
-// weatther_getter("sidi bibi")
+// weatther_getter("sattat")
+weatther_getter_2()

@@ -1,6 +1,16 @@
 export function products_render(array,container) {
+    const filter_section= document.getElementById('filter')
+    const category_array=[4]
     array.forEach(element => {
-        
+     if(!category_array.includes(element.category) ){
+         
+        const category_button=document.createElement('button')
+        category_button.textContent=element.category
+        category_button.className='border border-black rounded-xl m-3 p-2 font-semibold  hover:bg-slate-300'
+        filter_section.appendChild(category_button)
+        category_array.push(element.category)
+     }
+
         const article = document.createElement('article');
         article.className = 'product'
         article.setAttribute('id', element.id)
@@ -13,7 +23,7 @@ export function products_render(array,container) {
         <div>
         <span>${element.category}</span><span>${element.exposition}</span> <span>${element.watering} watering </span>
         </div>
-        <hr class="border-slate-600 border-2">
+        <hr class="border-slate-600 border-2 ">  
 
         <div class="flex justify-between">
         <div>
@@ -40,3 +50,7 @@ export function products_render(array,container) {
     });
 
 }
+
+// export  function filter_builder(){
+
+// }

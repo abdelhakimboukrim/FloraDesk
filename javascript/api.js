@@ -42,6 +42,15 @@ console.log("weather responsee:", res)
 if(!res.ok ) throw new error("hoola error")
     const data= await  res.json()
     console.log(data)
+    localStorage.setItem('weather',JSON.stringify(data))
 
 
 }
+
+
+export async function weatther_getter_2(){
+   const response= await  fetch('https://open-meteo.com/en/docs?bounding_box=30.1702,-9.8482,30.6702,-9.3482&hourly=&latitude=30.4202&longitude=-9.5982&location_mode=bounding_box')
+   const data= await response.json()
+   console.log(data)
+}
+
