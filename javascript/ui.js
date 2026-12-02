@@ -1,4 +1,0 @@
-products_render(array){
-    
-    
-}
