@@ -1,5 +1,17 @@
 console.log('indeeeeex working')
 import {products_fetcher , weatther_getter}from "./api.js"
+import { products_render } from "./ui.js"
+
+//doom slectionss
+const productsBox=document.getElementById('products_box')
+
+
+
+
+const data=JSON.parse(localStorage.getItem('plants'))
 
 products_fetcher()
-weatther_getter("sidi bibi")
+
+
+products_render(data,productsBox)
+// weatther_getter("sidi bibi")
