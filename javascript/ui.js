@@ -1,9 +1,16 @@
+import { myfilter } from "./filters.js";
+
 export function products_render(array,container) {
+    container.innerHTML=''
     const filter_section= document.getElementById('filter')
-    const category_array=[4]
+  
+    const category_array=Array.from(
+  filter_section.querySelectorAll('button'), 
+  button => button.textContent.trim() || []
+);
     array.forEach(element => {
      if(!category_array.includes(element.category) ){
-         
+         console.log(category_array)
         const category_button=document.createElement('button')
         category_button.textContent=element.category
         category_button.className='border border-black rounded-xl m-3 p-2 font-semibold  hover:bg-slate-300'
@@ -50,7 +57,6 @@ export function products_render(array,container) {
     });
 
 }
-
 // export  function filter_builder(){
 
 // }
