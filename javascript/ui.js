@@ -59,4 +59,23 @@ export function products_render(array,container) {
 }
 // export  function filter_builder(){
 
-// }
+export function modal_hundler(){
+const modal=document.getElementById('modal')
+const close_btn=document.getElementById('close_button')
+const add_btn= document.getElementById('add_btn')
+const form=document.getElementById('add_form') 
+
+
+add_btn.addEventListener('click', (e) => {
+
+//    loadDemoData()
+// console.log("yay")
+
+
+modal.showModal()
+
+close_btn.addEventListener('click', (e) => {
+
+   modal.close()})
+
+})}
