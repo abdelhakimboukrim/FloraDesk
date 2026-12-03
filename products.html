@@ -21,13 +21,55 @@
         <nav class="mainNav">
             <a class="selectedNav" href="index.html">Dashboard</a>
             <a href="products.html" class="selectedNav" >products</a>
-            <button class='btn-main' type="button" id="add_product">
+            <button class='btn-main' type="button" id="add_product"> add
             </button>
         </nav>
 
     </header>
     <main>
-         
+      <dialog id="modal" class="newForm" > 
+<form data-parsley-validate id="projetForm">
+
+            <label for="title">Title</label>
+            <input name="title" type="text" id='title' required
+                data-parsley-required-message="Ce champ est obligatoire.">
+
+            <label for="description">Description :</label>
+            <textarea name="description" type="text" id='description' required minlength="20"
+                data-parsley-minlength-message="Ce champ est obligatoire.et plus de 20 lettres"
+                data-parsley-required-message="Ce champ est obligatoire."></textarea>
+
+            <label for="Brief">Brief complete :</label>
+            <textarea name="Brief" type="text" id='Brief' required
+                data-parsley-required-message="Ce champ est obligatoire."> </textarea>
+
+
+            <label for="devs">nombre de devlopeurs : :</label>
+            <input name="devs " type="number" id='devs' required data-parsley-pattern="^[1-9][0-9]*$"
+                data-parsley-pattern-message="Entrez un nombre entier superior ou egal a 1">
+
+            <label for="techs">technologies: :</label>
+            <input name="techs" type="text" id='techs' required
+                data-parsley-pattern="^\s*[^,\s][^,]*(,\s*[^,\s][^,]*)*$"
+                data-parsley-pattern-message="Entrez une ou plusieurs technologies séparées par des virgules (ex. : HTML, CSS, JavaScript).">
+
+                <label for="days">Nombre de joures : :</label>
+            <input name="days" type="number" id='days' required data-parsley-pattern="^[1-9][0-9]*$"
+                data-parsley-pattern-message="Entrez un nombre entier superior ou egal a 1">
+
+            <label for="difficulty">Niveau de difficulté :</label>
+            <select name="difficulty" id="difficulty" required
+                data-parsley-required-message="Choisissez un niveau de difficulté.">
+                <option value="">Choisir un niveau</option>
+                <option value="Beginner">Beginner</option>
+                <option value="Intermediate">Intermediate</option>
+                <option value="Advanced">Advanced</option>
+            </select>
+
+            <button type="submit" class="btn-main  id='pdetails' mt-5"> Envoyer </button>
+        </form>
+
+</dialog>   
 <section id="searcch_section" class=" ">
 
     <input id="search"  placeholder="search" class="border-black border-2  w-[40%] h-[40px] rounded-md p-1 font-semibold  my-4">

@@ -50,3 +50,41 @@ h2{
 .product{
   @apply w-[450px] h-[600px] border border-solid border-black shadow-sm p-2 rounded-xl m-5 flex flex-col gap-5 
 }
+
+
+
+.newForm {
+    @apply m-auto w-[80%]  h-[80%]  rounded-xl border-2 border-solid border-teal-700 bg-white p-6 text-base text-slate-900 min-[800px]:w-[600px];
+  }
+ 
+
+
+  
+ 
+  .newForm label {
+    @apply mt-3 text-sm font-semibold text-slate-900;
+  }
+ 
+  .newForm input,
+  .newForm textarea {
+    @apply w-full rounded-lg border border-slate-400 bg-white px-3.5 py-2.5 text-base text-slate-900 focus:border-teal-700 focus:outline focus:outline-2 focus:outline-offset-2 focus:outline-teal-700;
+  }
+ 
+  .newForm textarea[name="Brief"] {
+    @apply min-h-[12rem] resize-y;
+  }
+ 
+  .newForm textarea[name='description'] {
+    @apply h-16
+  }
+ 
+
+.newForm input.parsley-error,
+  .newForm textarea.parsley-error {
+    @apply border-red-600;
+  }
+ 
+  .newForm .parsley-errors-list {
+    @apply m-0 list-none p-0 text-sm text-red-700;
+  }
+

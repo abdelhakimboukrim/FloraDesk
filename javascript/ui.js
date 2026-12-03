@@ -62,7 +62,7 @@ export function products_render(array,container) {
 export function modal_hundler(){
 const modal=document.getElementById('modal')
 const close_btn=document.getElementById('close_button')
-const add_btn= document.getElementById('add_btn')
+const add_btn= document.getElementById('add_product')
 const form=document.getElementById('add_form') 
 
 
